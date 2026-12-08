@@ -40,7 +40,3 @@ Here are some alternatives of LangChain which helps in building applications wit
 
 - [CampusX Youtube](campusx-youtube/README.md)
 
-
-
-Video-4: https://www.youtube.com/watch?v=3TGqlQxpuU0&list=PLKnIA16_RmvaTbihpo4MtzVm4XOQa0ER0&index=6
-
