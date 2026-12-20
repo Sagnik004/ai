@@ -3,3 +3,4 @@
 - [LangChain - working with **Models**](1_models/README.md)
 - [LangChain - **Prompts**](2_prompts/README.md)
 - [LangChain - **Structured Output**](3_structured_output/README.md)
+- [LangChain - **Output Parsers**](4_output_parsers/README.md)
