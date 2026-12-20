@@ -1,0 +1,76 @@
+# ==========================================
+# LangChain Core Framework
+# ==========================================
+langchain>=1.0,<2.0
+langchain-core>=1.0,<2.0 # technically installed as a dependency of "langchain", but keeping it explicit for better visibility
+langchain-text-splitters>=1.0
+
+# ==========================================
+# OpenAI Integration
+# ==========================================
+langchain-openai
+openai
+
+# ==========================================
+# Anthropic Integration
+# ==========================================
+langchain-anthropic
+
+# ==========================================
+# Google Gemini Integration
+# ==========================================
+langchain-google-genai
+google-genai
+
+# ==========================================
+# Hugging Face Integration
+# ==========================================
+# langchain-huggingface
+# transformers
+# huggingface-hub
+
+# ==========================================
+# Environment Variables
+# ==========================================
+python-dotenv
+
+# ==========================================
+# Data Validation Library
+# ==========================================
+pydantic
+
+# ==========================================
+# Machine Learning Utilities
+# ==========================================
+# numpy
+# scikit-learn
+
+# ==========================================
+# Optional: Legacy LangChain APIs, add only
+# if required, like legacy chains,
+# retrievers, indexing or hub functionality.
+# ==========================================
+# langchain-classic
+
+# ==========================================
+# Optional: Community Integrations
+# Add if using community document loaders,
+# vector stores or other integrations.
+# ==========================================
+# langchain-community
+
+# ==========================================
+# Optional: Stateful Agent Workflows
+# Add if directly using LangGraph APIs.
+# ==========================================
+# langgraph
+
+# ==========================================
+# Optional: for adding UI
+# ==========================================
+# streamlit==1.67.0
+
+# ==========================================
+# Optional: to visualize "chain"
+# ==========================================
+grandalf

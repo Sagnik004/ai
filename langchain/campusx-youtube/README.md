@@ -4,3 +4,4 @@
 - [LangChain - **Prompts**](2_prompts/README.md)
 - [LangChain - **Structured Output**](3_structured_output/README.md)
 - [LangChain - **Output Parsers**](4_output_parsers/README.md)
+- [LangChain - **Chains**](5_chains/README.md)
