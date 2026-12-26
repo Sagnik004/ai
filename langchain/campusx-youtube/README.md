@@ -6,3 +6,4 @@
 - [LangChain - **Output Parsers**](4_output_parsers/README.md)
 - [LangChain - **Chains**](5_chains/README.md)
 - [LangChain - **Runnables**](6_runnables/README.md)
+- [LangChain - **Document Loaders**](7_document_loaders/README.md)
