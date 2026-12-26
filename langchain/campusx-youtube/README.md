@@ -7,3 +7,4 @@
 - [LangChain - **Chains**](5_chains/README.md)
 - [LangChain - **Runnables**](6_runnables/README.md)
 - [LangChain - **Document Loaders**](7_document_loaders/README.md)
+- [LangChain - **Text Splitters**](8_text_splitters/README.md)
