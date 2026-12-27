@@ -8,3 +8,4 @@
 - [LangChain - **Runnables**](6_runnables/README.md)
 - [LangChain - **Document Loaders**](7_document_loaders/README.md)
 - [LangChain - **Text Splitters**](8_text_splitters/README.md)
+- [LangChain - **Vector Stores**](9_vector_stores/README.md)
