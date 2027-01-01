@@ -1,7 +1,7 @@
 # Text Splitters
 
 > [!NOTE]
-> Text Splitters is one of the many components through which we can create RAG based applications in LangChain. Refer [Document Loaders](../7_document_loaders/README.md), [Vector Stores](../8_text_splitters/README.md) for other components.
+> Text Splitters is one of the many components through which we can create RAG based applications in LangChain. Refer [Document Loaders](../7_document_loaders/README.md), [Vector Stores](../9_vector_stores/README.md), [Retrievers](../10_retrievers/README.md) for other components.
 
 ## Project Setup
 

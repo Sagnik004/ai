@@ -1,7 +1,7 @@
 # Vector Stores
 
 > [!NOTE]
-> Vector Stores is one of the many components through which we can create RAG based applications in LangChain. Refer [Document Loaders](../7_document_loaders/README.md), [Text Splitters](../8_text_splitters/README.md) for other components.
+> Vector Stores is one of the many components through which we can create RAG based applications in LangChain. Refer [Document Loaders](../7_document_loaders/README.md), [Text Splitters](../8_text_splitters/README.md), [Retrievers](../10_retrievers/README.md) for other components.
 
 ## Project Setup
 

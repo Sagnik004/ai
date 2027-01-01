@@ -1,7 +1,7 @@
 # Document Loaders
 
 > [!NOTE]
-> Document Loaders is one of the many components through which we can create RAG based applications in LangChain. Refer [Text Splitters](../8_text_splitters/README.md), [Vector Stores](../9_vector_stores/README.md) for other components.
+> Document Loaders is one of the many components through which we can create RAG based applications in LangChain. Refer [Text Splitters](../8_text_splitters/README.md), [Vector Stores](../9_vector_stores/README.md), [Retrievers](../10_retrievers/README.md) for other components.
 
 ## Project Setup
 
